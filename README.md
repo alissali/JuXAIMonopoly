@@ -1,0 +1,2 @@
+# JuXAIMonopoly
+Poor World Monopoly
